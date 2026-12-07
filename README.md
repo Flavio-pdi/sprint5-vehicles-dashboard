@@ -40,4 +40,6 @@ Executar o aplicativo:
 
 ## Aplicativo online
 
-O link será disponibilizado após a publicação no Render.
+O aplicativo está disponível publicamente no Render:
+
+https://sprint5-vehicles-dashboard-zfzq.onrender.com
